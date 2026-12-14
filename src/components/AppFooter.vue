@@ -6,7 +6,7 @@
   </footer>
 </template>
 
-<style setup>
+<style scoped>
 /* FOOTER */
 .footer {
   display: flex;

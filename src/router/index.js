@@ -11,11 +11,6 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/about',
-      name: 'about',
-      component: VideoPageView,
-    },
-    {
       path: '/video/:id',
       name: 'video',
       component: VideoPageView,
